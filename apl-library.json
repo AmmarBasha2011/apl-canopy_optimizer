@@ -1,20 +1,20 @@
 {
-  "name": "canopy_optimizer",
-  "package": "canopy-optimizer",
-  "version": "1.0.0",
-  "title": "مكتبة canopy_optimizer — مكتبة canopy للغة APL للغة APL",
-  "description": "مكتبة canopy للغة APL. كلمات عربية للغة APL تلف حزمة canopy.",
-  "entry": "canopy_optimizer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "canopy-optimizer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "canopy_optimizer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-canopy_optimizer"
+ "name": "canopy_optimizer",
+ "package": "canopy-optimizer",
+ "version": "1.0.0",
+ "title": "مكتبة canopy_optimizer للغة APL",
+ "description": "مكتبة canopy للغة APL. كلمات عربية للغة APL تلف حزمة canopy.",
+ "entry": "canopy_optimizer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "canopy-optimizer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "canopy_optimizer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-canopy_optimizer"
 }
